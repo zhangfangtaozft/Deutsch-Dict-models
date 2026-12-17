@@ -1,0 +1,4 @@
+phonemes-de.onnx is a modified version of wav2vec2-xlsr-53-espeak-cv-ft
+by Meta AI (https://huggingface.co/facebook/wav2vec2-xlsr-53-espeak-cv-ft),
+licensed under the Apache License 2.0. Modified: exported to ONNX and
+quantized to 4 bits.
